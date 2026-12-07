@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Insights &amp; Blog — LoopFI</title>
+  <meta name="description" content="Stay informed with LoopFI's latest insights on early-stage venture investing, startup playbooks, and portfolio news." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=League+Spartan:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumbs"><a href="index.html">Home</a> <span>/</span> <span>Blog</span></div>
+        <h1>Stay Informed with LoopFI's Latest Insights</h1>
+        <p>
+          Expert perspectives on early-stage startup investing, due diligence frameworks, and ecosystem updates from the LoopFI community.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <button type="button" class="filter-btn active" data-filter="all">All Insights</button>
+          <button type="button" class="filter-btn" data-filter="market">Market News</button>
+          <button type="button" class="filter-btn" data-filter="founders">Founder Playbook</button>
+          <button type="button" class="filter-btn" data-filter="portfolio">Portfolio Updates</button>
+        </div>
+
+        <div class="grid-3" style="margin-bottom:64px;">
+          <article class="card reveal" data-blog-category="market">
+            <div class="card-kicker">Market News &bull; Dec 10, 2024</div>
+            <h3>Unlocking Investment Opportunities with LoopFI</h3>
+            <p>How curated deal flow, Investment Committee due diligence, and active community mentorship democratize high-conviction startup investing.</p>
+            <a href="#unlocking-opportunities" class="card-link">Read Full Article &darr;</a>
+          </article>
+
+          <article class="card reveal" data-blog-category="founders">
+            <div class="card-kicker">Founder Playbook</div>
+            <h3>How to Structure Your Seed Pitch Deck for ICs</h3>
+            <p>A practical breakdown of the six core slides—Problem, Solution, Market Sizing, GTM Strategy, Team, and Capital Ask—that unlock conviction.</p>
+            <a href="founders.html#pitch-blueprint" class="card-link">Open Interactive Blueprint &rarr;</a>
+          </article>
+
+          <article class="card reveal" data-blog-category="portfolio">
+            <div class="card-kicker">Portfolio Updates</div>
+            <h3>Inside Our 100% Portfolio Survival Rate</h3>
+            <p>Why combining initial $150K–$300K checks with Fractional CFO, IT engineering, and PMF advisory protects downside and accelerates growth.</p>
+            <a href="about.html#leadership" class="card-link">Explore Track Record &rarr;</a>
+          </article>
+        </div>
+
+        <!-- Featured Full Article -->
+        <article id="unlocking-opportunities" class="form-card reveal" style="max-width:900px;margin:0 auto 56px;">
+          <span class="eyebrow">Featured Article &bull; Market News</span>
+          <h2 style="font-size:2.2rem;margin:16px 0 8px;">Unlocking Investment Opportunities with LoopFI</h2>
+          <p style="color:var(--ink-500);font-size:0.9rem;margin-bottom:26px;">Published December 10, 2024 &bull; LoopFI Editorial</p>
+
+          <p>
+            In an era where technological innovation drives global economic growth, connecting visionary investors with groundbreaking early-stage startups is more crucial than ever. LoopFI bridges that gap—creating a structured ecosystem of collaboration, disciplined diligence, and shared success.
+          </p>
+
+          <h3 style="margin:26px 0 10px;font-size:1.4rem;">What Is LoopFI?</h3>
+          <p>
+            LoopFI is an early-stage investment and innovation platform designed to democratize access to vetted startup opportunities. By focusing on a carefully curated selection of Seed and Pre-Series A ventures, LoopFI pairs capital access with deep operational insights.
+          </p>
+
+          <h3 style="margin:26px 0 10px;font-size:1.4rem;">Key Pillars of the LoopFI Platform</h3>
+          <ul style="padding-left:20px;display:flex;flex-direction:column;gap:10px;">
+            <li><strong>Curated Investment Options:</strong> Every startup undergoes rigorous Investment Committee screening before reaching syndicate members.</li>
+            <li><strong>Expert Due Diligence:</strong> Transparent financial assessments, market sizing, and competitive positioning empower informed allocation decisions.</li>
+            <li><strong>Community Engagement:</strong> Investors engage directly with founders through webinars, pitch sessions, and strategic advisory roles.</li>
+            <li><strong>Portfolio Diversification:</strong> Access high-conviction opportunities across AI/ML, Enterprise SaaS, BCI, HealthTech, ClimateTech, and Advanced Robotics.</li>
+          </ul>
+
+          <h3 style="margin:26px 0 10px;font-size:1.4rem;">The Future of Investing with LoopFI</h3>
+          <p style="margin-bottom:0;">
+            Whether you are an experienced angel investor, family office, or a technical founder building the next category leader, LoopFI provides the network, rigor, and operational support needed to unite, invest, and succeed together.
+          </p>
+        </article>
+
+        <!-- Newsletter Signup -->
+        <div class="form-card reveal" style="max-width:900px;margin:0 auto;background:var(--brand-sky-soft);border-color:var(--border-blue);">
+          <h3 style="font-size:1.6rem;margin-bottom:8px;">Subscribe to LoopFI Insights</h3>
+          <p style="margin-bottom:22px;">Receive market news, founder playbooks, and syndicate deal announcements.</p>
+          <form data-loopfi-form>
+            <input type="hidden" name="role" value="Newsletter Subscription" />
+            <div class="form-grid">
+              <div class="form-group" style="margin-bottom:0;">
+                <label for="nl-name">Name</label>
+                <input class="form-control" id="nl-name" name="name" type="text" placeholder="Your name" required />
+              </div>
+              <div class="form-group" style="margin-bottom:0;">
+                <label for="nl-email">Email</label>
+                <input class="form-control" id="nl-email" name="email" type="email" placeholder="you@company.com" required />
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary" style="margin-top:18px;">Sign Up for Updates</button>
+            <div class="form-feedback" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

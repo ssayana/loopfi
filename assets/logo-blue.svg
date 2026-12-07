@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 152" width="384" height="152" role="img" aria-label="LoopFI — Unite. Invest. Succeed.">
+  <defs>
+    <mask id="rocket-cutout-blue">
+      <rect width="384" height="152" fill="white" />
+      <!-- Exhaust trail breaking bottom-left rim of circle (166,79,r=34) -->
+      <path d="M135 103 C139 97 146 95 152 99 C149 106 142 109 135 103 Z" fill="black" />
+      <!-- Rocket oriented diagonally up-right at (166, 79) -->
+      <g transform="translate(167 78) rotate(45)">
+        <path d="M0 -24 C8 -14 10 -1 7 12 L-7 12 C-10 -1 -8 -14 0 -24 Z" fill="black" />
+        <path d="M-7 4 L-15 15 L-6 13 Z" fill="black" />
+        <path d="M7 4 L15 15 L6 13 Z" fill="black" />
+        <path d="M-2.5 11 L0 19 L2.5 11 Z" fill="black" />
+        <path d="M-5 15 C-5 21 0 28 0 28 C0 28 5 21 5 15 L2 16 L0 22 L-2 16 Z" fill="black" />
+        <circle cx="0" cy="-6" r="3.5" fill="white" />
+      </g>
+    </mask>
+  </defs>
+
+  <g fill="#0966c2">
+    <!-- L -->
+    <path d="M14 18 H35 V92 H70 V112 H14 Z" />
+
+    <!-- First 'o' centered at (100, 79) -->
+    <path fill-rule="evenodd" d="M100 45 A34 34 0 1 0 100 113 A34 34 0 1 0 100 45 Z M100 62 A17 17 0 1 1 100 96 A17 17 0 1 1 100 62 Z" />
+
+    <!-- Second 'o' centered at (166, 79) with Rocket Cutout -->
+    <circle cx="166" cy="79" r="34" mask="url(#rocket-cutout-blue)" />
+
+    <!-- 'p' with concentric bowl centered at (240, 79) -->
+    <path fill-rule="evenodd" d="M206 46 H226 V48 A34 34 0 1 1 226 110 V142 H206 Z M240 62 A17 17 0 1 0 240 96 A17 17 0 1 0 240 62 Z" />
+
+    <!-- 'F' -->
+    <path d="M281 18 H336 V38 H302 V56 H330 V75 H302 V112 H281 Z" />
+
+    <!-- 'I' -->
+    <rect x="346" y="18" width="22" height="94" rx="1" />
+
+    <!-- Tagline split around 'p' descender -->
+    <text x="198" y="138" text-anchor="end" font-family="'League Spartan', 'Inter', 'Arial Narrow', sans-serif" font-weight="800" font-size="16" letter-spacing="0.45">UNITE. INVEST.</text>
+    <text x="234" y="138" text-anchor="start" font-family="'League Spartan', 'Inter', 'Arial Narrow', sans-serif" font-weight="800" font-size="16" letter-spacing="0.45">SUCCEED.</text>
+  </g>
+</svg>
